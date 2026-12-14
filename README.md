@@ -17,7 +17,6 @@ In review:
 
 ## Selected projects
 
-- [PageWise](https://github.com/hemanthnagasai/PageWise): ask questions about a PDF and get answers grounded in the document, each citing its page. Tables, charts and images are described by a vision model at upload so they are searchable too.
 - [Portfolio](https://github.com/hemanthnagasai/Portfolio): my personal site, with a React and TypeScript front end, a FastAPI back end, Docker and CI. Live at [portfolio-r2vv.onrender.com](https://portfolio-r2vv.onrender.com).
 
 ## Tools
